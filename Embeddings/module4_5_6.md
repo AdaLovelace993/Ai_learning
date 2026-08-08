@@ -1,3 +1,5 @@
+## Module 4: Learning Embeddings (How Neural Networks Create Embeddings)
+
 # Chapter 1: The Problem
 
 Suppose your vocabulary contains four words:
