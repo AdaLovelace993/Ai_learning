@@ -1,88 +1,88 @@
 Complete RAG Course Roadmap
-# Module 0 — AI & NLP Prerequisites (1 Week)
+## Module 0 — AI & NLP Prerequisites (1 Week)
 Learn
-What is an LLM?
-Transformers
-Attention Mechanism
-Tokenization
-Context Window
-Prompt Engineering
-Hallucinations
+* What is an LLM?
+* Transformers
+* Attention Mechanism
+* Tokenization
+* Context Window
+* Prompt Engineering
+* Hallucinations
 
-Required Topics
+# Required Topics
  
-Encoder vs Decoder
-BERT
-GPT
-Embeddings
-Similarity Search
-Resources
-OpenAI Cookbook
-Hugging Face Course
+* Encoder vs Decoder
+* BERT
+* GPT
+* Embeddings
+* Similarity Search
+* Resources
+* OpenAI Cookbook
+* Hugging Face Course
 
 
-Module 1 — Information Retrieval (IR)
+## Module 1 — Information Retrieval (IR)
 
 This is the foundation of RAG.
 
 Learn
-Search Engines
-Inverted Index
-TF-IDF
-BM25
-Dense Retrieval
-Sparse Retrieval
-Hybrid Retrieval
-Concepts
-Precision
-Recall
-F1 Score
-MAP
-MRR
-nDCG
-Implement
+* Search Engines
+* Inverted Index
+* TF-IDF
+* BM25
+* Dense Retrieval
+* Sparse Retrieval
+* Hybrid Retrieval
+* Concepts
+* Precision
+* Recall
+* F1 Score
+* MAP
+* MRR
+* nDCG
+* Implement
 
-Build a mini search engine.
+-> Build a mini search engine.
 
 Resources
 Stanford IR Book
 
 
-Module 2 — Embeddings
+## Module 2 — Embeddings
 Learn
-Sentence Embeddings
-Word Embeddings
-OpenAI Embeddings
-BGE
-E5
-MiniLM
-Cohere Embeddings
-Understand
-Cosine Similarity
-Euclidean Distance
-Dot Product
-Practice
+* Sentence Embeddings
+* Word Embeddings
+* OpenAI Embeddings
+* BGE
+* E5
+* MiniLM
+* Cohere Embeddings
+* Understand
+* Cosine Similarity
+* Euclidean Distance
+* Dot Product
+* Practice
 
 Generate embeddings and compare semantic similarity.
 
 Resources
 Sentence Transformers Documentation
 
-Module 3 — Vector Databases
+## Module 3 — Vector Databases
 Learn
-Vector Search
-ANN Search
-HNSW
-IVF
-PQ
-Databases
-Chroma
-FAISS
-Pinecone
-Weaviate
-Qdrant
-Milvus
-Practice
+* Vector Search
+* ANN Search
+* HNSW
+* IVF
+* PQ
+* Databases
+* Chroma
+* FAISS
+* Pinecone
+* Weaviate
+* Qdrant
+* Milvus
+* Practice
 
 Store and retrieve embeddings.
 
@@ -90,7 +90,7 @@ Resources
 FAISS Documentation
 Qdrant Documentation
 
-Module 4 — Building Basic RAG
+## Module 4 — Building Basic RAG
 
 Understand the full pipeline:
 
@@ -126,65 +126,64 @@ LangChain Documentation
 
 RAG combines indexing, retrieval, and LLM generation to answer questions using external knowledge rather than relying only on the model's training data.
 
-Module 5 — Advanced Retrieval
+## Module 5 — Advanced Retrieval
 
-Learn
-Query Rewriting
-Query Expansion
-Multi Query Retrieval
-Parent Document Retrieval
-Recursive Retrieval
-Metadata Filtering
-Retrieval Techniques
-HyDE
-Self Query Retriever
-Contextual Compression
-Auto Merging Retriever
+* Query Rewriting
+* Query Expansion
+* Multi Query Retrieval
+* Parent Document Retrieval
+* Recursive Retrieval
+* Metadata Filtering
+* Retrieval Techniques
+* HyDE
+* Self Query Retriever
+* Contextual Compression
+* Auto Merging Retriever
 
 
-Module 6 — Reranking
+## Module 6 — Reranking
 Learn
 
 Why top-k retrieval is not enough.
 
 Study:
 
-Cross Encoder
-BGE Reranker
-Cohere Rerank
-Jina Reranker
+* Cross Encoder
+* BGE Reranker
+* Cohere Rerank
+* Jina Reranker
 
 
-Module 7 — Advanced RAG Architectures
+## Module 7 — Advanced RAG Architectures
 
 Study
 
-Naive RAG
-Corrective RAG (CRAG)
-Self RAG
-Adaptive RAG
-Graph RAG
-Agentic RAG
-Multi-Hop RAG
-Modular RAG
-Fusion RAG
-Recursive RAG
-Multimodal RAG
+* Naive RAG
+* Corrective RAG (CRAG)
+* Self RAG
+* Adaptive RAG
+* Graph RAG
+* Agentic RAG
+* Multi-Hop RAG
+* Modular RAG
+* Fusion RAG
+* Recursive RAG
+* Multimodal RAG
 
 Also learn when each architecture is appropriate for different workloads. Research toolkits like RAGLAB and FlashRAG provide implementations and benchmarks for many advanced approaches.
 
-Module 8 — Evaluation
+## Module 8 — Evaluation
 
 One of the most overlooked topics.
 
 Learn
 
-Faithfulness
-Groundedness
-Answer Relevance
-Context Recall
-Context Precision
-Hallucination Detection
+* Faithfulness
+* Groundedness
+* Answer Relevance
+* Context Recall
+* Context Precision
+* Hallucination Detection
 
 Frameworks
 
@@ -192,113 +191,103 @@ Ragas
 DeepEval
 TruLens
 LangSmith
-Module 9 — Production RAG
+
+## Module 9 — Production RAG
 Learn
 
-Caching
+* Caching
+* Streaming
+* Latency
+* Scaling
+* Monitoring
+* Observability
+* Guardrails
+* Access Control
+* Security
+* PII Detection
+* Cost Optimization
+* Prompt Injection Defense
+* Enterprise RAG systems require careful engineering around freshness, testing, security, and latency—not just retrieval quality.
 
-Streaming
-
-Latency
-
-Scaling
-
-Monitoring
-
-Observability
-
-Guardrails
-
-Access Control
-
-Security
-
-PII Detection
-
-Cost Optimization
-
-Prompt Injection Defense
-
-Enterprise RAG systems require careful engineering around freshness, testing, security, and latency—not just retrieval quality.
-
-Module 10 — Frameworks
+## Module 10 — Frameworks
 
 Learn each of these well.
 
-LangChain
-LangGraph
-LlamaIndex
-Haystack
-DSPy
-Semantic Kernel
+* LangChain
+* LangGraph
+* LlamaIndex
+* Haystack
+* DSPy
+* Semantic Kernel
 
 Community discussions increasingly recommend choosing frameworks based on your use case rather than assuming one is universally better.
 
-Module 11 — Projects
+## Module 11 — Projects
 
 Build progressively:
 
-PDF Chatbot
-Resume Assistant
-Company Knowledge Base
-Legal Document QA
-Medical Assistant
-Research Paper Search
-Codebase Assistant
-Financial Report Analyzer
-YouTube Video QA
-Multimodal RAG
-GraphRAG Knowledge Assistant
-Enterprise RAG with Authentication
+* PDF Chatbot
+* Resume Assistant
+* Company Knowledge Base
+* Legal Document QA
+* Medical Assistant
+* Research Paper Search
+* Codebase Assistant
+* Financial Report Analyzer
+* YouTube Video QA
+* Multimodal RAG
+* GraphRAG Knowledge Assistant
+* Enterprise RAG with Authentication
 
 
-Module 12 — Research Papers
+## Module 12 — Research Papers
 
 Read these foundational papers and reports:
 
-Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (original RAG paper)
-Self-RAG
-Corrective RAG (CRAG)
-GraphRAG
-RAPTOR
-HyDE
-FlashRAG
-RAGLAB
-Best Documentation
-OpenAI Cookbook
-LangChain Docs
-LlamaIndex Docs
-Hugging Face Learn
-Sentence Transformers
-Qdrant Docs
-FAISS Documentation
-Free Courses
-DeepLearning.AI Courses
-freeCodeCamp YouTube
-IBM SkillsBuild
-Class Central RAG Course List (curated list of free and paid RAG courses)
-GitHub Repositories
-Awesome RAG Repository
-LangChain GitHub
-LlamaIndex GitHub
-Haystack GitHub
-DSPy GitHub
+* Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (original RAG paper)
+* Self-RAG
+* Corrective RAG (CRAG)
+* GraphRAG
+* RAPTOR
+* HyDE
+* FlashRAG
+* RAGLAB
+* Best Documentation
+* OpenAI Cookbook
+* LangChain Docs
+* LlamaIndex Docs
+* Hugging Face Learn
+* Sentence Transformers
+* Qdrant Docs
+* FAISS Documentation
+* Free Courses
+* DeepLearning.AI Courses
+* freeCodeCamp YouTube
+* IBM SkillsBuild
+* Class Central RAG Course List (curated list of free and paid RAG courses)
+* GitHub Repositories
+* Awesome RAG Repository
+* LangChain GitHub
+* LlamaIndex GitHub
+* Haystack GitHub
+* DSPy GitHub
 
-The Awesome RAG repository is a valuable catalog of frameworks, papers, benchmarks, vector databases, and evaluation tools for deeper exploration.
+## The Awesome RAG repository is a valuable catalog of frameworks, papers, benchmarks, vector databases, and evaluation tools for deeper exploration.
 
 Suggested learning order
-LLM fundamentals
-Information Retrieval
-Embeddings
-Vector Databases
-Basic RAG
-Advanced Retrieval
-Reranking
-Evaluation
-Production RAG
-Advanced RAG architectures
-End-to-end projects
-Research papers
+
+* LLM fundamentals
+* Information Retrieval
+* Embeddings
+* Vector Databases
+* Basic RAG
+* Advanced Retrieval
+* Reranking
+* Evaluation
+* Production RAG
+* Advanced RAG architectures
+* End-to-end projects
+* Research papers
 
 Following this sequence will give you both the theoretical background and the engineering skills needed to build production-quality RAG systems.
 
