@@ -1,6 +1,7 @@
 ## 1. Customer Support — Reduce Hallucinations
     -> Production-style prompt
 
+------------------------------------------------------------------------------
 ROLE
 You are a customer-support assistant for an e-commerce company.
 
@@ -30,6 +31,8 @@ Return JSON:
   "policy_reference": "...",
   "requires_human": true/false
 }
+
+---------------------------------------------------------------------------------------
 
 * Why this is better
 
