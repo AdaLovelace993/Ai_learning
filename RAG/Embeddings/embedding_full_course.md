@@ -1,16 +1,16 @@
-Module 1 — Why Embeddings Exist
+## Module 1 — Why Embeddings Exist
 
 Goal
 Understand why embeddings are one of the foundations of modern AI.
 
 Topics
 
-One-hot encoding
-Why one-hot vectors fail
-Similarity vs identity
-Dense vector representations
-Semantic meaning
-Continuous vector spaces
+* One-hot encoding
+* Why one-hot vectors fail
+* Similarity vs identity
+* Dense vector representations
+* Semantic meaning
+* Continuous vector spaces
 
 Exercises
 
@@ -23,18 +23,18 @@ Project
 Create a simple semantic search using manually designed vectors.
 
  
-Module 2 — Vector Mathematics
+## Module 2 — Vector Mathematics
 
 Topics
 
-Vectors
-Norms
-Euclidean distance
-Manhattan distance
-Dot product
-Cosine similarity
-Angles
-Matrix multiplication
+* Vectors
+* Norms
+* Euclidean distance
+* Manhattan distance
+* Dot product
+* Cosine similarity
+* Angles
+* Matrix multiplication
 
 Learn
 

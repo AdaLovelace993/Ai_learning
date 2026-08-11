@@ -57,13 +57,12 @@ Query:
 Keyword search might prioritize documents containing "regain" and "access."
 
 Vector search can retrieve:
-
 "To recover your account, use the password reset option."
-
 even though the wording is different.
 
 2. Embedding and similarity questions
-5. How does vector similarity work?
+
+5   . How does vector similarity work?
 
 We compare the query vector with document vectors using a similarity or distance metric.
 
